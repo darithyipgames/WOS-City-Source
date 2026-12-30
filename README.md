@@ -1,4 +1,4 @@
-# WoS City
+# @WoS City
 
 Source code of **WoS City 1.0**, a remaster mod for the PC version of *Spider-Man: Web of Shadows*.
 [По-русски ниже](#по-русски)
