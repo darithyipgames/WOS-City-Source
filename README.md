@@ -1,7 +1,6 @@
 # WoS City
 
 Source code of **WoS City 1.0**, a remaster mod for the PC version of *Spider-Man: Web of Shadows*.
-[По-русски ниже](#по-русски)
 
 New lighting, weather and time of day, night lamps, comic outlines, new menus and HUD, a reflex dodge, a charged jump, DualSense support. The mod hooks Direct3D 9 of the game and runs it through DXVK.
 
